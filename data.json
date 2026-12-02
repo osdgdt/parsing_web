@@ -562,40 +562,6 @@
       "lastSeen": "2026-11-30T05:14:33Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "role": "cameriera",
-      "title": "Cameriere/Cameriera - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia, filiale di Brescia, ricerca un/una cameriere/a per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-01T05:14:42Z",
-      "lastSeen": "2026-12-02T05:14:19Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "role": "cameriera",
-      "title": "Cameriere/a - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia, filiale di Brescia, ricerca un/una cameriere/a per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-01T05:14:42Z",
-      "lastSeen": "2026-12-02T05:14:19Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "indeed-areadocks-sala-brescia",
       "role": "cameriera",
       "title": "Personale di Sala - Areadocks",
@@ -625,7 +591,8 @@
       "datePosted": null,
       "description": "Randstad Italia, filiale di Brescia, ricerca un/una cuoco/a per attività di ristorazione a Brescia.",
       "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-02T05:14:19Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/cuocoa-junior_brescia_89030b85-93c1-476f-87a8-da8b7198b2f2/",
@@ -641,7 +608,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una cuoco/a junior per attività di ristorazione a Brescia.",
       "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-02T05:14:19Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/aiuto-cuoco-haccp-fmnb_brescia_6719260f-a1ea-42d0-8e1a-723d8eaabfbc/",
@@ -657,7 +625,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una aiuto cuoco con certificazione HACCP per attività di ristorazione a Brescia.",
       "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-02T05:14:19Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addetta-mensa_lumezzane_5717b3c0-03e0-40b8-aef9-22b6f9af94b5/",
@@ -673,7 +642,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una addetta mensa in somministrazione per struttura di ristorazione collettiva a Lumezzane.",
       "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-02T05:14:19Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addetta-mensa_brescia_808c7722-d5a4-4f1c-86ee-3a64887bee85/",
@@ -689,7 +659,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una addetta mensa in somministrazione per struttura di ristorazione collettiva a Brescia.",
       "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-02T05:14:19Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addetta-mensa_brescia_f5b5e9bc-2c38-46ec-b000-755681cc74b6/",
@@ -705,7 +676,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una addetta mensa in somministrazione per struttura di ristorazione collettiva a Brescia.",
       "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-02T05:14:19Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
