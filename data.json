@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T05:14:19Z",
+  "lastUpdated": "2026-12-03T05:14:44Z",
   "listings": [
     {
       "id": "gigroup-responsabile-bar-brescia",
@@ -15,7 +15,7 @@
       "datePosted": null,
       "description": "Contratto a tempo indeterminato, avvio previsto 6 ottobre 2026.",
       "firstSeen": "2026-10-03T05:10:30Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-addetto-a-gastronomia-full-time-brescia/1319089/",
@@ -31,7 +31,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca addetto/a gastronomia full time per punto vendita a Brescia.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-addetti-e-ristorazione-brescia/1325287/",
@@ -47,7 +47,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca addetti/e ristorazione a Brescia, apprendistato part-time.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-cuoco-cameriere/1326331/",
@@ -63,7 +63,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca cuoco/cameriere settore Horeca a Brescia.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-cuoco-cameriere/1326309/",
@@ -79,7 +79,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca cuoco/cameriere settore Horeca a Brescia.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "areadocks-cuoco-pizzaiolo-brescia",
@@ -143,7 +143,7 @@
       "datePosted": "2026-08-02",
       "description": "Gi Group, filiale di Brescia, seleziona per azienda del settore hotellerie una figura che unisce mansioni di cuoco e cameriere, contratto a tempo determinato CCNL Turismo, turni 07-15/15-23 su 5 giorni a settimana.",
       "firstSeen": "2026-10-20T05:13:52Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "bluhotelbrixia-cuocojunior-castenedolo",
@@ -255,7 +255,7 @@
       "datePosted": null,
       "description": "Italmark, catena di supermercati, ricerca una cassiera per punto vendita a Brescia.",
       "firstSeen": "2026-11-07T05:14:03Z",
-      "lastSeen": "2026-11-30T05:14:33Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "indeed-areadocks-barman-brescia",
@@ -399,7 +399,7 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una barista per locale a Prevalle.",
       "firstSeen": "2026-11-13T05:18:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/cameriere-mfnb_brescia_c65d8dac-f876-4819-aaad-46407bed038a/",
@@ -415,7 +415,7 @@
       "datePosted": "2026-09-16",
       "description": "Randstad Italia, filiale di Brescia, ricerca un/una cameriere/a part-time per catena di ristorazione in zona Sorbanella/Brescia Sud, nessuna esperienza richiesta.",
       "firstSeen": "2026-11-14T05:13:41Z",
-      "lastSeen": "2026-12-02T05:14:19Z"
+      "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
       "id": "https://www.subito.it/offerte-lavoro/barista-brescia-661276220.htm",
@@ -678,6 +678,118 @@
       "firstSeen": "2026-12-02T05:14:19Z",
       "lastSeen": "2026-12-02T05:14:19Z",
       "linkVerifyFailCount": 1
+    },
+    {
+      "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-promoter/1398663/",
+      "role": "reception",
+      "title": "Promoter - Brescia",
+      "company": "Gi Group",
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-promoter/1398663/",
+      "source": "gigroup",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Gi Group ricerca un/a promoter per attivita di vendita a Brescia, contratto di lavoro occasionale, inizio previsto 30/11/2026.",
+      "firstSeen": "2026-12-03T05:14:44Z",
+      "lastSeen": "2026-12-03T05:14:44Z"
+    },
+    {
+      "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/ghedi-brescia-promoter/1398685/",
+      "role": "reception",
+      "title": "Promoter Tabaccherie - Ghedi",
+      "company": "Gi Group (C2C)",
+      "location": "Ghedi",
+      "comune": "ghedi",
+      "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/ghedi-brescia-promoter/1398685/",
+      "source": "gigroup",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Gi Group, per il brand C2C, ricerca un/a promoter/brand ambassador per attivita di vendita in tabaccherie nella zona di Ghedi e Brescia, per multinazionale del settore tabacco.",
+      "firstSeen": "2026-12-03T05:14:44Z",
+      "lastSeen": "2026-12-03T05:14:44Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_collebeato_5291e451-1e81-48d1-a2fa-41280b9fef9d/",
+      "role": "cucina",
+      "title": "Addetto/a al Banco Pasticceria - Collebeato",
+      "company": null,
+      "location": "Collebeato",
+      "comune": "collebeato",
+      "url": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_collebeato_5291e451-1e81-48d1-a2fa-41280b9fef9d/",
+      "source": "randstad",
+      "salary": "21.000-25.000 EUR/anno",
+      "contractType": "tempo-pieno",
+      "datePosted": null,
+      "description": "Randstad Italia, filiale di Brescia, ricerca per rinomata realta del settore pasticceria della zona di Collebeato un/una addetto/a al banco, almeno un anno di esperienza richiesto.",
+      "firstSeen": "2026-12-03T05:14:44Z",
+      "lastSeen": "2026-12-03T05:14:44Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/aiuto-pasticcerea_collebeato_21fa2005-cb4d-449d-9c29-9e5bccf9ce4a/",
+      "role": "cucina",
+      "title": "Aiuto Pasticcere/a - Collebeato",
+      "company": null,
+      "location": "Collebeato",
+      "comune": "collebeato",
+      "url": "https://www.randstad.it/offerte-lavoro/aiuto-pasticcerea_collebeato_21fa2005-cb4d-449d-9c29-9e5bccf9ce4a/",
+      "source": "randstad",
+      "salary": "12.000-15.000 EUR/anno",
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia ricerca un/una aiuto pasticcere/a per laboratorio di pasticceria a Collebeato.",
+      "firstSeen": "2026-12-03T05:14:44Z",
+      "lastSeen": "2026-12-03T05:14:44Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/stage-pasticciere-pasticciera_collebeato_8a34408b-a31c-42ca-b812-0d7e37a47800/",
+      "role": "cucina",
+      "title": "Stage Pasticciere/a - Collebeato",
+      "company": null,
+      "location": "Collebeato",
+      "comune": "collebeato",
+      "url": "https://www.randstad.it/offerte-lavoro/stage-pasticciere-pasticciera_collebeato_8a34408b-a31c-42ca-b812-0d7e37a47800/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia propone uno stage come pasticciere/a presso un laboratorio di pasticceria a Collebeato.",
+      "firstSeen": "2026-12-03T05:14:44Z",
+      "lastSeen": "2026-12-03T05:14:44Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
+      "role": "cucina",
+      "title": "Banconista - Rezzato",
+      "company": null,
+      "location": "Rezzato",
+      "comune": "rezzato",
+      "url": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
+      "source": "randstad",
+      "salary": "15.000-18.000 EUR/anno",
+      "contractType": "part-time",
+      "datePosted": null,
+      "description": "Randstad Italia ricerca un/una banconista part-time (30 ore settimanali) per attivita della zona di Rezzato, circa un anno di esperienza richiesto.",
+      "firstSeen": "2026-12-03T05:14:44Z",
+      "lastSeen": "2026-12-03T05:14:44Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_mazzano_70d60a7b-52d6-4dab-84dc-3f6a708277e2/",
+      "role": "cucina",
+      "title": "Addetto/a al Banco Pasticceria - Mazzano",
+      "company": null,
+      "location": "Mazzano",
+      "comune": "mazzano",
+      "url": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_mazzano_70d60a7b-52d6-4dab-84dc-3f6a708277e2/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia ricerca un/una addetto/a al banco per pasticceria della zona di Mazzano.",
+      "firstSeen": "2026-12-03T05:14:44Z",
+      "lastSeen": "2026-12-03T05:14:44Z"
     }
   ]
 }
