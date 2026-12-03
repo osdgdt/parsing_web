@@ -578,108 +578,6 @@
       "lastSeen": "2026-12-01T05:14:42Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/cuocoa_brescia_b4bbc8bb-7be6-43fc-9c5e-f5be3ddeca43/",
-      "role": "cucina",
-      "title": "Cuoco/a - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/cuocoa_brescia_b4bbc8bb-7be6-43fc-9c5e-f5be3ddeca43/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia, filiale di Brescia, ricerca un/una cuoco/a per attività di ristorazione a Brescia.",
-      "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/cuocoa-junior_brescia_89030b85-93c1-476f-87a8-da8b7198b2f2/",
-      "role": "cucina",
-      "title": "Cuoco/a Junior - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/cuocoa-junior_brescia_89030b85-93c1-476f-87a8-da8b7198b2f2/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una cuoco/a junior per attività di ristorazione a Brescia.",
-      "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/aiuto-cuoco-haccp-fmnb_brescia_6719260f-a1ea-42d0-8e1a-723d8eaabfbc/",
-      "role": "cucina",
-      "title": "Aiuto Cuoco HACCP - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/aiuto-cuoco-haccp-fmnb_brescia_6719260f-a1ea-42d0-8e1a-723d8eaabfbc/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una aiuto cuoco con certificazione HACCP per attività di ristorazione a Brescia.",
-      "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/addetta-mensa_lumezzane_5717b3c0-03e0-40b8-aef9-22b6f9af94b5/",
-      "role": "cucina",
-      "title": "Addetta Mensa - Lumezzane",
-      "company": null,
-      "location": "Lumezzane",
-      "comune": "lumezzane",
-      "url": "https://www.randstad.it/offerte-lavoro/addetta-mensa_lumezzane_5717b3c0-03e0-40b8-aef9-22b6f9af94b5/",
-      "source": "randstad",
-      "salary": "7-9 EUR/ora",
-      "contractType": "part-time",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una addetta mensa in somministrazione per struttura di ristorazione collettiva a Lumezzane.",
-      "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/addetta-mensa_brescia_808c7722-d5a4-4f1c-86ee-3a64887bee85/",
-      "role": "cucina",
-      "title": "Addetta Mensa - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/addetta-mensa_brescia_808c7722-d5a4-4f1c-86ee-3a64887bee85/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "part-time",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una addetta mensa in somministrazione per struttura di ristorazione collettiva a Brescia.",
-      "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/addetta-mensa_brescia_f5b5e9bc-2c38-46ec-b000-755681cc74b6/",
-      "role": "cucina",
-      "title": "Addetta Mensa - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/addetta-mensa_brescia_f5b5e9bc-2c38-46ec-b000-755681cc74b6/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "part-time",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una addetta mensa in somministrazione per struttura di ristorazione collettiva a Brescia.",
-      "firstSeen": "2026-12-02T05:14:19Z",
-      "lastSeen": "2026-12-02T05:14:19Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-promoter/1398663/",
       "role": "reception",
       "title": "Promoter - Brescia",
@@ -725,7 +623,8 @@
       "datePosted": null,
       "description": "Randstad Italia, filiale di Brescia, ricerca per rinomata realta del settore pasticceria della zona di Collebeato un/una addetto/a al banco, almeno un anno di esperienza richiesto.",
       "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z"
+      "lastSeen": "2026-12-03T05:14:44Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/aiuto-pasticcerea_collebeato_21fa2005-cb4d-449d-9c29-9e5bccf9ce4a/",
@@ -741,7 +640,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una aiuto pasticcere/a per laboratorio di pasticceria a Collebeato.",
       "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z"
+      "lastSeen": "2026-12-03T05:14:44Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/stage-pasticciere-pasticciera_collebeato_8a34408b-a31c-42ca-b812-0d7e37a47800/",
@@ -757,7 +657,8 @@
       "datePosted": null,
       "description": "Randstad Italia propone uno stage come pasticciere/a presso un laboratorio di pasticceria a Collebeato.",
       "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z"
+      "lastSeen": "2026-12-03T05:14:44Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
@@ -773,7 +674,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una banconista part-time (30 ore settimanali) per attivita della zona di Rezzato, circa un anno di esperienza richiesto.",
       "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z"
+      "lastSeen": "2026-12-03T05:14:44Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_mazzano_70d60a7b-52d6-4dab-84dc-3f6a708277e2/",
@@ -789,7 +691,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una addetto/a al banco per pasticceria della zona di Mazzano.",
       "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z"
+      "lastSeen": "2026-12-03T05:14:44Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
