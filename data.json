@@ -610,91 +610,6 @@
       "lastSeen": "2026-12-03T05:14:44Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_collebeato_5291e451-1e81-48d1-a2fa-41280b9fef9d/",
-      "role": "cucina",
-      "title": "Addetto/a al Banco Pasticceria - Collebeato",
-      "company": null,
-      "location": "Collebeato",
-      "comune": "collebeato",
-      "url": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_collebeato_5291e451-1e81-48d1-a2fa-41280b9fef9d/",
-      "source": "randstad",
-      "salary": "21.000-25.000 EUR/anno",
-      "contractType": "tempo-pieno",
-      "datePosted": null,
-      "description": "Randstad Italia, filiale di Brescia, ricerca per rinomata realta del settore pasticceria della zona di Collebeato un/una addetto/a al banco, almeno un anno di esperienza richiesto.",
-      "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/aiuto-pasticcerea_collebeato_21fa2005-cb4d-449d-9c29-9e5bccf9ce4a/",
-      "role": "cucina",
-      "title": "Aiuto Pasticcere/a - Collebeato",
-      "company": null,
-      "location": "Collebeato",
-      "comune": "collebeato",
-      "url": "https://www.randstad.it/offerte-lavoro/aiuto-pasticcerea_collebeato_21fa2005-cb4d-449d-9c29-9e5bccf9ce4a/",
-      "source": "randstad",
-      "salary": "12.000-15.000 EUR/anno",
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una aiuto pasticcere/a per laboratorio di pasticceria a Collebeato.",
-      "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/stage-pasticciere-pasticciera_collebeato_8a34408b-a31c-42ca-b812-0d7e37a47800/",
-      "role": "cucina",
-      "title": "Stage Pasticciere/a - Collebeato",
-      "company": null,
-      "location": "Collebeato",
-      "comune": "collebeato",
-      "url": "https://www.randstad.it/offerte-lavoro/stage-pasticciere-pasticciera_collebeato_8a34408b-a31c-42ca-b812-0d7e37a47800/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia propone uno stage come pasticciere/a presso un laboratorio di pasticceria a Collebeato.",
-      "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
-      "role": "cucina",
-      "title": "Banconista - Rezzato",
-      "company": null,
-      "location": "Rezzato",
-      "comune": "rezzato",
-      "url": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
-      "source": "randstad",
-      "salary": "15.000-18.000 EUR/anno",
-      "contractType": "part-time",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una banconista part-time (30 ore settimanali) per attivita della zona di Rezzato, circa un anno di esperienza richiesto.",
-      "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_mazzano_70d60a7b-52d6-4dab-84dc-3f6a708277e2/",
-      "role": "cucina",
-      "title": "Addetto/a al Banco Pasticceria - Mazzano",
-      "company": null,
-      "location": "Mazzano",
-      "comune": "mazzano",
-      "url": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_mazzano_70d60a7b-52d6-4dab-84dc-3f6a708277e2/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una addetto/a al banco per pasticceria della zona di Mazzano.",
-      "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-03T05:14:44Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/roncadelle-brescia-addetto-a-ristorazione-roncadelle-bs/1367421/",
       "role": "cucina",
       "title": "Addetto/a Ristorazione - Roncadelle (BS)",
@@ -740,7 +655,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una cameriere/a per attivita di ristorazione a Brescia.",
       "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-04T05:14:22Z"
+      "lastSeen": "2026-12-04T05:14:22Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
@@ -756,7 +672,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una cameriere/cameriera per attivita di ristorazione a Brescia.",
       "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-04T05:14:22Z"
+      "lastSeen": "2026-12-04T05:14:22Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/banconista_brescia_4c234e9f-c0fb-492f-937e-a9d1b5788ea9/",
@@ -772,7 +689,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una banconista per attivita a Brescia.",
       "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-04T05:14:22Z"
+      "lastSeen": "2026-12-04T05:14:22Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/barista-fmnb_brescia_a56588b0-da68-435e-87d2-a1c05ae1a7ca/",
@@ -788,7 +706,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una barista per locale a Brescia.",
       "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-04T05:14:22Z"
+      "lastSeen": "2026-12-04T05:14:22Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
