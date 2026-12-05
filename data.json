@@ -642,74 +642,6 @@
       "lastSeen": "2026-12-04T05:14:22Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "role": "cameriera",
-      "title": "Cameriere/a - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una cameriere/a per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-05T05:14:16Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "role": "cameriera",
-      "title": "Cameriere/Cameriera - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una cameriere/cameriera per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-05T05:14:16Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/banconista_brescia_4c234e9f-c0fb-492f-937e-a9d1b5788ea9/",
-      "role": "cucina",
-      "title": "Banconista - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/banconista_brescia_4c234e9f-c0fb-492f-937e-a9d1b5788ea9/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una banconista per attivita a Brescia.",
-      "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-05T05:14:16Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/barista-fmnb_brescia_a56588b0-da68-435e-87d2-a1c05ae1a7ca/",
-      "role": "barista",
-      "title": "Barista - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/barista-fmnb_brescia_a56588b0-da68-435e-87d2-a1c05ae1a7ca/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una barista per locale a Brescia.",
-      "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-04T05:14:22Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco_rodengo-saiano_12b12ecf-d190-4716-b03d-997d51836654/",
       "role": "cucina",
       "title": "Addetto/a al Banco - Rodengo-Saiano",
@@ -723,7 +655,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una addetto/a al banco per azienda del settore food a Rodengo-Saiano, con assistenza alla clientela e preparazione.",
       "firstSeen": "2026-12-05T05:14:16Z",
-      "lastSeen": "2026-12-05T05:14:16Z"
+      "lastSeen": "2026-12-05T05:14:16Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addettoa-alla-reception-sales-centro-estetico_brescia_6e914fa9-b9ca-4ceb-a8ec-aaf24b2d7559/",
@@ -739,7 +672,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una addetto/a alla reception sales per centro estetico a Brescia.",
       "firstSeen": "2026-12-05T05:14:16Z",
-      "lastSeen": "2026-12-05T05:14:16Z"
+      "lastSeen": "2026-12-05T05:14:16Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
