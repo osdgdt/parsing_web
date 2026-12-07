@@ -642,40 +642,6 @@
       "lastSeen": "2026-12-04T05:14:22Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco_rodengo-saiano_12b12ecf-d190-4716-b03d-997d51836654/",
-      "role": "cucina",
-      "title": "Addetto/a al Banco - Rodengo-Saiano",
-      "company": null,
-      "location": "Rodengo-Saiano",
-      "comune": "rodengo-saiano",
-      "url": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco_rodengo-saiano_12b12ecf-d190-4716-b03d-997d51836654/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una addetto/a al banco per azienda del settore food a Rodengo-Saiano, con assistenza alla clientela e preparazione.",
-      "firstSeen": "2026-12-05T05:14:16Z",
-      "lastSeen": "2026-12-05T05:14:16Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/addettoa-alla-reception-sales-centro-estetico_brescia_6e914fa9-b9ca-4ceb-a8ec-aaf24b2d7559/",
-      "role": "reception",
-      "title": "Addetto/a alla Reception Sales - Centro Estetico - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/addettoa-alla-reception-sales-centro-estetico_brescia_6e914fa9-b9ca-4ceb-a8ec-aaf24b2d7559/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una addetto/a alla reception sales per centro estetico a Brescia.",
-      "firstSeen": "2026-12-05T05:14:16Z",
-      "lastSeen": "2026-12-05T05:14:16Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "adecco-barista-baratlantic-esselunga-brescia",
       "role": "barista",
       "title": "Barista - Bar Atlantic Esselunga (PT/FT) - Brescia",
@@ -689,7 +655,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a barista per il Bar Atlantic Esselunga a Brescia, disponibilita part-time o full-time.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
@@ -705,7 +672,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una cameriere/a per attivita di ristorazione a Brescia.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
@@ -721,7 +689,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una cameriere/a a Brescia.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_mazzano_70d60a7b-52d6-4dab-84dc-3f6a708277e2/",
@@ -737,7 +706,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una addetto/a al banco per pasticceria a Mazzano.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_collebeato_5291e451-1e81-48d1-a2fa-41280b9fef9d/",
@@ -753,7 +723,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una addetto/a al banco per pasticceria a Collebeato.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
@@ -769,7 +740,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una banconista a Rezzato.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/banconista_brescia_a77cef0e-72e3-46c0-ad2c-5f0eb07d4170/",
@@ -785,7 +757,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una banconista a Brescia.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "randstad-banconista-barista-pasticceria-lumezzane",
@@ -801,7 +774,8 @@
       "datePosted": null,
       "description": "Randstad Italia, filiale di Brescia, ricerca per pasticceria della zona di Lumezzane (BS) una figura di banconista/barista.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addetti-vendita-reparto-pane-part-time-brescia-brescia-brescia/a96395fe-eaaa-4162-972a-ccce159e01a4",
@@ -817,7 +791,8 @@
       "datePosted": null,
       "description": "Adecco ricerca addetti/e vendita per il reparto pane in un supermercato a Brescia, part-time, licenza media richiesta.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addetto-reparto-pane-anche-junior-supermercato-brescia-brescia-brescia/1871-540",
@@ -833,7 +808,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a addetto/a al reparto pane, anche junior, per supermercato a Brescia.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/receptionist-ad-ospitaletto-bs-parttimecategorie-protette-ospitaletto-brescia/5534-4665",
@@ -849,7 +825,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a receptionist riservato a categorie protette (L.68/99) per azienda a Ospitaletto, gestione accoglienza e controllo accessi.",
       "firstSeen": "2026-12-07T05:15:23Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-07T05:15:23Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
