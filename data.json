@@ -722,74 +722,6 @@
       "lastSeen": "2026-12-09T05:14:15Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "role": "cameriera",
-      "title": "Cameriere/Cameriera - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una cameriere/a per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-09T05:14:15Z",
-      "lastSeen": "2026-12-10T05:13:38Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "role": "cameriera",
-      "title": "Cameriere/a - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una cameriere/a per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-09T05:14:15Z",
-      "lastSeen": "2026-12-10T05:13:38Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
-      "role": "barista",
-      "title": "Barista - Bar Atlantic Esselunga (PT/FT) - Brescia",
-      "company": "Esselunga",
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
-      "source": "adecco",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Adecco ricerca un/a barista per il Bar Atlantic all'interno di un punto vendita Esselunga a Brescia, part-time o full-time.",
-      "firstSeen": "2026-12-09T05:14:15Z",
-      "lastSeen": "2026-12-10T05:13:38Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/addettoa-alla-reception-sales-centro-estetico_brescia_6e914fa9-b9ca-4ceb-a8ec-aaf24b2d7559/",
-      "role": "reception",
-      "title": "Addetto/a alla Reception Sales - Centro Estetico - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/addettoa-alla-reception-sales-centro-estetico_brescia_6e914fa9-b9ca-4ceb-a8ec-aaf24b2d7559/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/una addetto/a reception/sales per centro estetico a Brescia.",
-      "firstSeen": "2026-12-09T05:14:15Z",
-      "lastSeen": "2026-12-09T05:14:15Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-brand-ambassador/1334045/",
       "role": "reception",
       "title": "Brand Ambassador - Brescia",
@@ -851,7 +783,8 @@
       "datePosted": null,
       "description": "Randstad Italia, filiale di Brescia, ricerca per rinomata realta operante nel settore della pasticceria della zona di Lumezzane (BS) una figura di Banconista/Barista.",
       "firstSeen": "2026-12-10T05:13:38Z",
-      "lastSeen": "2026-12-10T05:13:38Z"
+      "lastSeen": "2026-12-10T05:13:38Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "randstad-addetta-mensa-lumezzane",
@@ -867,7 +800,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un'addetta mensa per struttura nella zona di Lumezzane (BS).",
       "firstSeen": "2026-12-10T05:13:38Z",
-      "lastSeen": "2026-12-10T05:13:38Z"
+      "lastSeen": "2026-12-10T05:13:38Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/cassierea-scaffalistaa-gdo-concesio-concesio-brescia/dc506d57-2112-44e2-8197-452999d2dec4",
@@ -883,7 +817,8 @@
       "datePosted": null,
       "description": "Adecco Italia Spa, filiale di Villa Carcina, ricerca un/una cassiere/a scaffalista per un supermercato situato a Concesio (BS).",
       "firstSeen": "2026-12-10T05:13:38Z",
-      "lastSeen": "2026-12-10T05:13:38Z"
+      "lastSeen": "2026-12-10T05:13:38Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addettoa-accoglienza-sala-slot-san-zeno-san-zeno-naviglio-brescia/fd88baf1-56f1-456d-a9ad-41c99670e54b",
@@ -899,7 +834,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a addetto/a accoglienza per sala slot a San Zeno Naviglio (BS).",
       "firstSeen": "2026-12-10T05:13:38Z",
-      "lastSeen": "2026-12-10T05:13:38Z"
+      "lastSeen": "2026-12-10T05:13:38Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
