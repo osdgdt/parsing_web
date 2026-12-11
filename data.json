@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T05:13:38Z",
+  "lastUpdated": "2026-12-11T05:14:11Z",
   "listings": [
     {
       "id": "gigroup-responsabile-bar-brescia",
@@ -47,7 +47,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca addetti/e ristorazione a Brescia, apprendistato part-time.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-10T05:13:38Z"
+      "lastSeen": "2026-12-11T05:14:11Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-cuoco-cameriere/1326331/",
@@ -63,7 +63,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca cuoco/cameriere settore Horeca a Brescia.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-10T05:13:38Z"
+      "lastSeen": "2026-12-11T05:14:11Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-cuoco-cameriere/1326309/",
@@ -79,7 +79,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca cuoco/cameriere settore Horeca a Brescia.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-10T05:13:38Z"
+      "lastSeen": "2026-12-11T05:14:11Z"
     },
     {
       "id": "areadocks-cuoco-pizzaiolo-brescia",
@@ -271,7 +271,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a addetto/a ristorazione part-time (20h) in somministrazione per punto vendita a Roncadelle, con mansioni di impiattamento e pulizia cucina/locale.",
       "firstSeen": "2026-11-08T05:13:02Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-11T05:14:11Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/nave-brescia-receptionist-con-lingue/1357539/",
@@ -303,7 +303,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca addetti/e per il reparto food, part-time 20 ore settimanali, per punto vendita a Roncadelle.",
       "firstSeen": "2026-11-12T05:14:40Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-11T05:14:11Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/roncadelle-brescia-addetto-a-area-food-pt-24h-roncadelle-bs/1390219/",
@@ -319,7 +319,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a addetto/a per l'area food, part-time 24 ore settimanali, per punto vendita a Roncadelle.",
       "firstSeen": "2026-11-12T05:14:40Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
+      "lastSeen": "2026-12-11T05:14:11Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-addetti-e-alle-vendite-brescia/1387589/",
@@ -383,7 +383,7 @@
       "datePosted": "2026-09-16",
       "description": "Randstad Italia, filiale di Brescia, ricerca un/una cameriere/a part-time per catena di ristorazione in zona Sorbanella/Brescia Sud, nessuna esperienza richiesta.",
       "firstSeen": "2026-11-14T05:13:41Z",
-      "lastSeen": "2026-12-10T05:13:38Z"
+      "lastSeen": "2026-12-11T05:14:11Z"
     },
     {
       "id": "https://www.subito.it/offerte-lavoro/barista-brescia-661276220.htm",
@@ -591,7 +591,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a addetto/a ristorazione per punto vendita a Roncadelle.",
       "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-04T05:14:22Z"
+      "lastSeen": "2026-12-11T05:14:11Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-staff-accoglienza-e-portierato-settore-automotive-brescia/2222222303/",
@@ -836,6 +836,86 @@
       "firstSeen": "2026-12-10T05:13:38Z",
       "lastSeen": "2026-12-10T05:13:38Z",
       "linkVerifyFailCount": 1
+    },
+    {
+      "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-allievi-responsabili-bar-brescia/1363291/",
+      "role": "barista",
+      "title": "Allievi Responsabili Bar - Brescia",
+      "company": "Gi Group",
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-allievi-responsabili-bar-brescia/1363291/",
+      "source": "gigroup",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Contratto a tempo indeterminato per allievo/a responsabile bar a Brescia, settore retail/bar.",
+      "firstSeen": "2026-12-11T05:14:11Z",
+      "lastSeen": "2026-12-11T05:14:11Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
+      "role": "cameriera",
+      "title": "Cameriere/a - Brescia",
+      "company": "Randstad",
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia, filiale di Brescia, ricerca cameriere/a per il settore ristorazione.",
+      "firstSeen": "2026-12-11T05:14:11Z",
+      "lastSeen": "2026-12-11T05:14:11Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
+      "role": "cameriera",
+      "title": "Cameriere/a - Brescia",
+      "company": "Randstad",
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia, filiale di Brescia, ricerca cameriere/a per il settore ristorazione.",
+      "firstSeen": "2026-12-11T05:14:11Z",
+      "lastSeen": "2026-12-11T05:14:11Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
+      "role": "cameriera",
+      "title": "Cameriere di Sala - Part Time Weekend - Brescia",
+      "company": "Randstad",
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "weekend-sera",
+      "datePosted": null,
+      "description": "Randstad Italia, filiale di Brescia, ricerca cameriere/a di sala part-time weekend.",
+      "firstSeen": "2026-12-11T05:14:11Z",
+      "lastSeen": "2026-12-11T05:14:11Z"
+    },
+    {
+      "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
+      "role": "barista",
+      "title": "Barista - Bar Atlantic Esselunga",
+      "company": "Adecco",
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
+      "source": "adecco",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Adecco ricerca un/a barista per il bar Atlantic all'interno di un punto vendita Esselunga a Brescia, part-time o full-time, contratto in somministrazione.",
+      "firstSeen": "2026-12-11T05:14:11Z",
+      "lastSeen": "2026-12-11T05:14:11Z"
     }
   ]
 }
