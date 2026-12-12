@@ -786,74 +786,6 @@
       "lastSeen": "2026-12-12T05:14:35Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "role": "cameriera",
-      "title": "Cameriere/a - Brescia",
-      "company": "Randstad",
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia, filiale di Brescia, ricerca cameriere/a per il settore ristorazione.",
-      "firstSeen": "2026-12-11T05:14:11Z",
-      "lastSeen": "2026-12-12T05:14:35Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "role": "cameriera",
-      "title": "Cameriere/a - Brescia",
-      "company": "Randstad",
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia, filiale di Brescia, ricerca cameriere/a per il settore ristorazione.",
-      "firstSeen": "2026-12-11T05:14:11Z",
-      "lastSeen": "2026-12-12T05:14:35Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
-      "role": "cameriera",
-      "title": "Cameriere di Sala - Part Time Weekend - Brescia",
-      "company": "Randstad",
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "weekend-sera",
-      "datePosted": null,
-      "description": "Randstad Italia, filiale di Brescia, ricerca cameriere/a di sala part-time weekend.",
-      "firstSeen": "2026-12-11T05:14:11Z",
-      "lastSeen": "2026-12-12T05:14:35Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
-      "role": "barista",
-      "title": "Barista - Bar Atlantic Esselunga",
-      "company": "Adecco",
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
-      "source": "adecco",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Adecco ricerca un/a barista per il bar Atlantic all'interno di un punto vendita Esselunga a Brescia, part-time o full-time, contratto in somministrazione.",
-      "firstSeen": "2026-12-11T05:14:11Z",
-      "lastSeen": "2026-12-12T05:14:35Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-responsabile-sala_-brescia/1394187/",
       "role": "cameriera",
       "title": "Responsabile Sala - Brescia",
@@ -883,7 +815,8 @@
       "datePosted": null,
       "description": "Randstad Italia, filiale di Brescia, seleziona per nota catena di ristorazione/birreria un/a addetto/a alla cucina, nessuna esperienza richiesta.",
       "firstSeen": "2026-12-12T05:14:35Z",
-      "lastSeen": "2026-12-12T05:14:35Z"
+      "lastSeen": "2026-12-12T05:14:35Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/cuocoa-capo-partita-mensa-aziendale-rodengo-saiano-brescia/c0077e97-e45e-4a23-a61d-03cbbc6a123a",
@@ -899,7 +832,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a cuoco/a capo partita per mensa aziendale a Rodengo Saiano.",
       "firstSeen": "2026-12-12T05:14:35Z",
-      "lastSeen": "2026-12-12T05:14:35Z"
+      "lastSeen": "2026-12-12T05:14:35Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addettoa-accoglienza-sala-slot-san-zeno-san-zeno-naviglio-brescia/fd88baf1-56f1-456d-a9ad-41c99670e54b",
@@ -915,7 +849,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a addetto/a accoglienza per sala slot a San Zeno Naviglio, contratto a tempo indeterminato.",
       "firstSeen": "2026-12-12T05:14:35Z",
-      "lastSeen": "2026-12-12T05:14:35Z"
+      "lastSeen": "2026-12-12T05:14:35Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_mazzano_70d60a7b-52d6-4dab-84dc-3f6a708277e2/",
@@ -931,7 +866,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a addetto/a al banco per pasticceria a Mazzano.",
       "firstSeen": "2026-12-12T05:14:35Z",
-      "lastSeen": "2026-12-12T05:14:35Z"
+      "lastSeen": "2026-12-12T05:14:35Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addettoa-al-banco-pasticceria_collebeato_5291e451-1e81-48d1-a2fa-41280b9fef9d/",
@@ -947,7 +883,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a addetto/a al banco per pasticceria a Collebeato.",
       "firstSeen": "2026-12-12T05:14:35Z",
-      "lastSeen": "2026-12-12T05:14:35Z"
+      "lastSeen": "2026-12-12T05:14:35Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
@@ -963,7 +900,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a banconista per punto vendita a Rezzato.",
       "firstSeen": "2026-12-12T05:14:35Z",
-      "lastSeen": "2026-12-12T05:14:35Z"
+      "lastSeen": "2026-12-12T05:14:35Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/banconista_brescia_a77cef0e-72e3-46c0-ad2c-5f0eb07d4170/",
@@ -979,7 +917,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a banconista per punto vendita a Brescia.",
       "firstSeen": "2026-12-12T05:14:35Z",
-      "lastSeen": "2026-12-12T05:14:35Z"
+      "lastSeen": "2026-12-12T05:14:35Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/barista-fmnb_brescia_a56588b0-da68-435e-87d2-a1c05ae1a7ca/",
@@ -995,7 +934,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a barista per il settore food & beverage a Brescia.",
       "firstSeen": "2026-12-12T05:14:35Z",
-      "lastSeen": "2026-12-12T05:14:35Z"
+      "lastSeen": "2026-12-12T05:14:35Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
