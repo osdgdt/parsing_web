@@ -802,40 +802,6 @@
       "lastSeen": "2026-12-15T05:13:53Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/addettoa-alla-cucina_brescia_76bff412-ec28-4729-914d-39173df1e7a6/",
-      "role": "cucina",
-      "title": "Addetto/a alla Cucina - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/addettoa-alla-cucina_brescia_76bff412-ec28-4729-914d-39173df1e7a6/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "part-time",
-      "datePosted": null,
-      "description": "Randstad ricerca addetto/a alla cucina a Brescia, somministrazione, nessuna esperienza richiesta.",
-      "firstSeen": "2026-12-14T05:11:00Z",
-      "lastSeen": "2026-12-15T05:13:53Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.adecco.com/it-it/cerca-lavoro/cuocoa-capo-partita-mensa-aziendale-rodengo-saiano-brescia/c0077e97-e45e-4a23-a61d-03cbbc6a123a",
-      "role": "cucina",
-      "title": "Cuoco/a Capo Partita - Mensa Aziendale (Rodengo Saiano)",
-      "company": null,
-      "location": "Rodengo Saiano",
-      "comune": "rodengo-saiano",
-      "url": "https://www.adecco.com/it-it/cerca-lavoro/cuocoa-capo-partita-mensa-aziendale-rodengo-saiano-brescia/c0077e97-e45e-4a23-a61d-03cbbc6a123a",
-      "source": "adecco",
-      "salary": "1.700€ - 1.750€ al mese",
-      "contractType": "tempo-pieno",
-      "datePosted": null,
-      "description": "Adecco ricerca Cuoco/a Capo Partita per mensa aziendale a Rodengo Saiano.",
-      "firstSeen": "2026-12-14T05:11:00Z",
-      "lastSeen": "2026-12-15T05:13:53Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
       "role": "barista",
       "title": "Barista - Bar Atlantic Esselunga (PT/FT) - Brescia",
@@ -849,7 +815,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a barista per il Bar Atlantic presso Esselunga a Brescia, disponibilita part-time o full-time.",
       "firstSeen": "2026-12-15T05:13:53Z",
-      "lastSeen": "2026-12-15T05:13:53Z"
+      "lastSeen": "2026-12-15T05:13:53Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addettoa-accoglienza-sala-slot-san-zeno-san-zeno-naviglio-brescia/fd88baf1-56f1-456d-a9ad-41c99670e54b",
@@ -865,7 +832,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a addetto/a accoglienza per sala slot a San Zeno Naviglio, ruolo di reception/back office, richiesto diploma di scuola media.",
       "firstSeen": "2026-12-15T05:13:53Z",
-      "lastSeen": "2026-12-15T05:13:53Z"
+      "lastSeen": "2026-12-15T05:13:53Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
@@ -881,7 +849,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a cameriere/a per locale a Brescia.",
       "firstSeen": "2026-12-15T05:13:53Z",
-      "lastSeen": "2026-12-15T05:13:53Z"
+      "lastSeen": "2026-12-15T05:13:53Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
@@ -897,7 +866,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a cameriere/a per locale a Brescia.",
       "firstSeen": "2026-12-15T05:13:53Z",
-      "lastSeen": "2026-12-15T05:13:53Z"
+      "lastSeen": "2026-12-15T05:13:53Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
@@ -913,7 +883,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a cameriere/a di sala part-time per turni weekend a Brescia.",
       "firstSeen": "2026-12-15T05:13:53Z",
-      "lastSeen": "2026-12-15T05:13:53Z"
+      "lastSeen": "2026-12-15T05:13:53Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/barista-fmnb_brescia_a56588b0-da68-435e-87d2-a1c05ae1a7ca/",
@@ -929,7 +900,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a barista per locale a Brescia.",
       "firstSeen": "2026-12-15T05:13:53Z",
-      "lastSeen": "2026-12-15T05:13:53Z"
+      "lastSeen": "2026-12-15T05:13:53Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/cuocoa_brescia_b4bbc8bb-7be6-43fc-9c5e-f5be3ddeca43/",
@@ -945,7 +917,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a cuoco/a per locale a Brescia.",
       "firstSeen": "2026-12-15T05:13:53Z",
-      "lastSeen": "2026-12-15T05:13:53Z"
+      "lastSeen": "2026-12-15T05:13:53Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/aiuto-cuoco-haccp-fmnb_brescia_6719260f-a1ea-42d0-8e1a-723d8eaabfbc/",
@@ -961,7 +934,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a aiuto cuoco con certificazione HACCP per Brescia, inserimento in somministrazione.",
       "firstSeen": "2026-12-15T05:13:53Z",
-      "lastSeen": "2026-12-15T05:13:53Z"
+      "lastSeen": "2026-12-15T05:13:53Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
