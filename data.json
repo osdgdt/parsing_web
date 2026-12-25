@@ -658,40 +658,6 @@
       "lastSeen": "2026-12-24T05:08:39Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/addettoa-alla-cucina_brescia_76bff412-ec28-4729-914d-39173df1e7a6/",
-      "role": "cucina",
-      "title": "Addetto/a alla Cucina - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/addettoa-alla-cucina_brescia_76bff412-ec28-4729-914d-39173df1e7a6/",
-      "source": "randstad",
-      "salary": "15.000-18.000 EUR/anno",
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia, filiale di Brescia, seleziona per nota catena di ristorazione/birreria un/a addetto/a alla cucina, nessuna esperienza richiesta.",
-      "firstSeen": "2026-12-24T05:08:39Z",
-      "lastSeen": "2026-12-24T05:08:39Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.adecco.com/it-it/cerca-lavoro/cuocoa-capo-partita-mensa-aziendale-rodengo-saiano-brescia/c0077e97-e45e-4a23-a61d-03cbbc6a123a",
-      "role": "cucina",
-      "title": "Cuoco/a Capo Partita - Mensa Aziendale - Rodengo Saiano",
-      "company": null,
-      "location": "Rodengo Saiano",
-      "comune": "rodengo-saiano",
-      "url": "https://www.adecco.com/it-it/cerca-lavoro/cuocoa-capo-partita-mensa-aziendale-rodengo-saiano-brescia/c0077e97-e45e-4a23-a61d-03cbbc6a123a",
-      "source": "adecco",
-      "salary": "1.700-1.750 EUR/mese",
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Adecco ricerca un/a cuoco/a capo partita per mensa aziendale a Rodengo Saiano, contratto temporaneo con responsabilita sulla linea di produzione in cucina.",
-      "firstSeen": "2026-12-24T05:08:39Z",
-      "lastSeen": "2026-12-24T05:08:39Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-responsabile-sala_-brescia/1421499/",
       "role": "cameriera",
       "title": "Responsabile Sala - Brescia",
@@ -708,23 +674,6 @@
       "lastSeen": "2026-12-24T05:08:39Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
-      "role": "cucina",
-      "title": "Banconista - Rezzato",
-      "company": null,
-      "location": "Rezzato",
-      "comune": "rezzato",
-      "url": "https://www.randstad.it/offerte-lavoro/banconista_rezzato_3ff88e02-c457-464a-beed-fe5c4f050483/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad Italia ricerca un/a banconista per punto vendita a Rezzato.",
-      "firstSeen": "2026-12-24T05:08:39Z",
-      "lastSeen": "2026-12-24T05:08:39Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
       "role": "cameriera",
       "title": "Cameriere/Cameriera - Brescia",
@@ -738,7 +687,8 @@
       "datePosted": null,
       "description": "Randstad Italia, filiale di Brescia, ricerca un/a cameriere/a per locale di ristorazione a Brescia.",
       "firstSeen": "2026-12-25T05:10:00Z",
-      "lastSeen": "2026-12-25T05:10:00Z"
+      "lastSeen": "2026-12-25T05:10:00Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
@@ -754,7 +704,8 @@
       "datePosted": null,
       "description": "Randstad Italia, filiale di Brescia, ricerca un/a cameriere/a per locale di ristorazione a Brescia.",
       "firstSeen": "2026-12-25T05:10:00Z",
-      "lastSeen": "2026-12-25T05:10:00Z"
+      "lastSeen": "2026-12-25T05:10:00Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
@@ -770,7 +721,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a cameriere/a di sala part-time weekend per locale in zona Mompiano, Brescia.",
       "firstSeen": "2026-12-25T05:10:00Z",
-      "lastSeen": "2026-12-25T05:10:00Z"
+      "lastSeen": "2026-12-25T05:10:00Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
@@ -786,7 +738,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a barista per il Bar Atlantic all'interno di Esselunga a Brescia, part-time o full-time, preparazione caffetteria e servizio clienti.",
       "firstSeen": "2026-12-25T05:10:00Z",
-      "lastSeen": "2026-12-25T05:10:00Z"
+      "lastSeen": "2026-12-25T05:10:00Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
