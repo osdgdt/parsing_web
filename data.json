@@ -639,7 +639,8 @@
       "datePosted": null,
       "description": "Adecco ricerca barista per bar Atlantic Esselunga a Brescia, preparazione caffetteria e servizio clienti.",
       "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-27T05:07:57Z"
+      "lastSeen": "2026-12-27T05:07:57Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
@@ -655,7 +656,8 @@
       "datePosted": null,
       "description": "Randstad ricerca cameriere/a di sala part-time weekend per attivita di ristorazione a Brescia.",
       "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-27T05:07:57Z"
+      "lastSeen": "2026-12-27T05:07:57Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
@@ -671,7 +673,8 @@
       "datePosted": null,
       "description": "Randstad ricerca cameriere/a per attivita di ristorazione a Brescia.",
       "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-27T05:07:57Z"
+      "lastSeen": "2026-12-27T05:07:57Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
@@ -687,7 +690,8 @@
       "datePosted": null,
       "description": "Randstad ricerca cameriere/a per attivita di ristorazione a Brescia.",
       "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-27T05:07:57Z"
+      "lastSeen": "2026-12-27T05:07:57Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/lavapiatti_brescia_f98dca89-29ac-4143-a931-ef52975e9afc/",
@@ -703,7 +707,8 @@
       "datePosted": null,
       "description": "Randstad ricerca lavapiatti per attivita di ristorazione a Brescia.",
       "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-27T05:07:57Z"
+      "lastSeen": "2026-12-27T05:07:57Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/lavapiatti-part-time-weekend-12h_brescia_9fe8a86e-cf05-4778-938d-ec305a6bfdce/",
@@ -719,7 +724,8 @@
       "datePosted": null,
       "description": "Randstad ricerca lavapiatti part-time weekend 12h per attivita di ristorazione a Brescia.",
       "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-27T05:07:57Z"
+      "lastSeen": "2026-12-27T05:07:57Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
