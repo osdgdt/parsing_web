@@ -626,108 +626,6 @@
       "lastSeen": "2026-12-27T05:07:57Z"
     },
     {
-      "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
-      "role": "barista",
-      "title": "Barista - Bar Atlantic Esselunga (PT/FT)",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
-      "source": "adecco",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Adecco ricerca barista per bar Atlantic Esselunga a Brescia, preparazione caffetteria e servizio clienti.",
-      "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-28T05:10:08Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
-      "role": "cameriera",
-      "title": "Cameriere di Sala Part Time Weekend",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "weekend-sera",
-      "datePosted": null,
-      "description": "Randstad ricerca cameriere/a di sala part-time weekend per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-28T05:10:08Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "role": "cameriera",
-      "title": "Cameriere/a - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad ricerca cameriere/a per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-28T05:10:08Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "role": "cameriera",
-      "title": "Cameriere/Cameriera - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad ricerca cameriere/a per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-28T05:10:08Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/lavapiatti_brescia_f98dca89-29ac-4143-a931-ef52975e9afc/",
-      "role": "cucina",
-      "title": "Lavapiatti - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/lavapiatti_brescia_f98dca89-29ac-4143-a931-ef52975e9afc/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad ricerca lavapiatti per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-27T05:07:57Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/lavapiatti-part-time-weekend-12h_brescia_9fe8a86e-cf05-4778-938d-ec305a6bfdce/",
-      "role": "cucina",
-      "title": "Lavapiatti Part Time Weekend 12h - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/lavapiatti-part-time-weekend-12h_brescia_9fe8a86e-cf05-4778-938d-ec305a6bfdce/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "weekend-sera",
-      "datePosted": null,
-      "description": "Randstad ricerca lavapiatti part-time weekend 12h per attivita di ristorazione a Brescia.",
-      "firstSeen": "2026-12-27T05:07:57Z",
-      "lastSeen": "2026-12-27T05:07:57Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/receptionist-ad-ospitaletto-bs-parttimecategorie-protette-ospitaletto-brescia/5534-4665",
       "role": "reception",
       "title": "Receptionist ad Ospitaletto (BS) - Part Time (categorie protette)",
@@ -741,7 +639,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a receptionist part-time a Ospitaletto (BS), riservato a categorie protette (L.68/99).",
       "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-28T05:10:08Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/addettoa-alla-reception-sales-centro-estetico_brescia_6e914fa9-b9ca-4ceb-a8ec-aaf24b2d7559/",
@@ -757,7 +656,8 @@
       "datePosted": null,
       "description": "Randstad ricerca un/a addetto/a reception/sales per centro estetico a Brescia.",
       "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-28T05:10:08Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/barista-fmnb_brescia_a56588b0-da68-435e-87d2-a1c05ae1a7ca/",
@@ -773,7 +673,8 @@
       "datePosted": null,
       "description": "Randstad ricerca un/a barista per attivita a Brescia.",
       "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-28T05:10:08Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
