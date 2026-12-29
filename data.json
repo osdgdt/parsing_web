@@ -610,57 +610,6 @@
       "lastSeen": "2026-12-27T05:07:57Z"
     },
     {
-      "id": "https://www.adecco.com/it-it/cerca-lavoro/receptionist-ad-ospitaletto-bs-parttimecategorie-protette-ospitaletto-brescia/5534-4665",
-      "role": "reception",
-      "title": "Receptionist ad Ospitaletto (BS) - Part Time (categorie protette)",
-      "company": null,
-      "location": "Ospitaletto",
-      "comune": "ospitaletto",
-      "url": "https://www.adecco.com/it-it/cerca-lavoro/receptionist-ad-ospitaletto-bs-parttimecategorie-protette-ospitaletto-brescia/5534-4665",
-      "source": "adecco",
-      "salary": null,
-      "contractType": "part-time",
-      "datePosted": null,
-      "description": "Adecco ricerca un/a receptionist part-time a Ospitaletto (BS), riservato a categorie protette (L.68/99).",
-      "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-29T05:08:30Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/addettoa-alla-reception-sales-centro-estetico_brescia_6e914fa9-b9ca-4ceb-a8ec-aaf24b2d7559/",
-      "role": "reception",
-      "title": "Addetto/a alla Reception/Sales - Centro Estetico - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/addettoa-alla-reception-sales-centro-estetico_brescia_6e914fa9-b9ca-4ceb-a8ec-aaf24b2d7559/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad ricerca un/a addetto/a reception/sales per centro estetico a Brescia.",
-      "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-29T05:08:30Z",
-      "linkVerifyFailCount": 1
-    },
-    {
-      "id": "https://www.randstad.it/offerte-lavoro/barista-fmnb_brescia_a56588b0-da68-435e-87d2-a1c05ae1a7ca/",
-      "role": "barista",
-      "title": "Barista - Brescia",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/barista-fmnb_brescia_a56588b0-da68-435e-87d2-a1c05ae1a7ca/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Randstad ricerca un/a barista per attivita a Brescia.",
-      "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-29T05:08:30Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
       "role": "cameriera",
       "title": "Cameriere/Cameriera - Brescia",
@@ -674,7 +623,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una cameriere/a per attività di ristorazione a Brescia.",
       "firstSeen": "2026-12-29T05:08:30Z",
-      "lastSeen": "2026-12-29T05:08:30Z"
+      "lastSeen": "2026-12-29T05:08:30Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
@@ -690,7 +640,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una cameriere/a per attività di ristorazione a Brescia.",
       "firstSeen": "2026-12-29T05:08:30Z",
-      "lastSeen": "2026-12-29T05:08:30Z"
+      "lastSeen": "2026-12-29T05:08:30Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
@@ -706,7 +657,8 @@
       "datePosted": null,
       "description": "Randstad Italia, per nota birreria della zona di Brescia (Mompiano), ricerca un/a cameriere/a di sala part-time nel weekend, nessuna esperienza richiesta.",
       "firstSeen": "2026-12-29T05:08:30Z",
-      "lastSeen": "2026-12-29T05:08:30Z"
+      "lastSeen": "2026-12-29T05:08:30Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/commesso-settore-gdo-fmnb-brescia-e-provincia_brescia_328558a2-57f1-4ae0-bb9a-89733c1b11d3/",
@@ -722,7 +674,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a commesso/a per il settore GDO (grande distribuzione organizzata) a Brescia e provincia.",
       "firstSeen": "2026-12-29T05:08:30Z",
-      "lastSeen": "2026-12-29T05:08:30Z"
+      "lastSeen": "2026-12-29T05:08:30Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/banconista_brescia_4c234e9f-c0fb-492f-937e-a9d1b5788ea9/",
@@ -738,7 +691,8 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/a banconista per attività di bar/pasticceria a Brescia.",
       "firstSeen": "2026-12-29T05:08:30Z",
-      "lastSeen": "2026-12-29T05:08:30Z"
+      "lastSeen": "2026-12-29T05:08:30Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
@@ -754,7 +708,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a barista per il Bar Atlantic all'interno di un punto vendita Esselunga a Brescia, part-time o full-time.",
       "firstSeen": "2026-12-29T05:08:30Z",
-      "lastSeen": "2026-12-29T05:08:30Z"
+      "lastSeen": "2026-12-29T05:08:30Z",
+      "linkVerifyFailCount": 1
     },
     {
       "id": "https://www.adecco.com/it-it/cerca-lavoro/cassierea-scaffalistaa-gdo-concesio-concesio-brescia/dc506d57-2112-44e2-8197-452999d2dec4",
@@ -770,7 +725,8 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a cassiere/a-scaffalista/a per punto vendita GDO a Concesio.",
       "firstSeen": "2026-12-29T05:08:30Z",
-      "lastSeen": "2026-12-29T05:08:30Z"
+      "lastSeen": "2026-12-29T05:08:30Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
