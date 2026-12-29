@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T05:10:08Z",
+  "lastUpdated": "2026-12-29T05:08:30Z",
   "listings": [
     {
       "id": "gigroup-responsabile-bar-brescia",
@@ -15,7 +15,7 @@
       "datePosted": null,
       "description": "Contratto a tempo indeterminato, avvio previsto 6 ottobre 2026.",
       "firstSeen": "2026-10-03T05:10:30Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-addetto-a-gastronomia-full-time-brescia/1319089/",
@@ -63,7 +63,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca cuoco/cameriere settore Horeca a Brescia.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-cuoco-cameriere/1326309/",
@@ -79,7 +79,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca cuoco/cameriere settore Horeca a Brescia.",
       "firstSeen": "2026-10-07T05:08:24Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "areadocks-cuoco-pizzaiolo-brescia",
@@ -143,7 +143,7 @@
       "datePosted": "2026-08-02",
       "description": "Gi Group, filiale di Brescia, seleziona per azienda del settore hotellerie una figura che unisce mansioni di cuoco e cameriere, contratto a tempo determinato CCNL Turismo, turni 07-15/15-23 su 5 giorni a settimana.",
       "firstSeen": "2026-10-20T05:13:52Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "gigroup-addettivendite-brescia-4",
@@ -160,22 +160,6 @@
       "description": "Gi Group ricerca addetti/e alle vendite per punto vendita in provincia di Brescia.",
       "firstSeen": "2026-10-24T05:15:06Z",
       "lastSeen": "2026-12-15T05:13:53Z"
-    },
-    {
-      "id": "gigroup-addettovendita-castenedolo-1390097",
-      "role": "commessa",
-      "title": "Addetto/a Vendita - Castenedolo",
-      "company": "Gi Group",
-      "location": "Castenedolo",
-      "comune": "castenedolo",
-      "url": "https://www.gigroup.it/offerte-lavoro-dettaglio/castenedolo-brescia-addetto-a-vendita/1390097/",
-      "source": "gigroup",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Gi Group ricerca un/a addetto/a vendita per punto vendita a Castenedolo.",
-      "firstSeen": "2026-10-30T05:15:36Z",
-      "lastSeen": "2026-12-07T05:15:23Z"
     },
     {
       "id": "indeed-italmark-cassiera-brescia",
@@ -287,7 +271,7 @@
       "datePosted": null,
       "description": "Randstad Italia ricerca un/una barista per locale a Prevalle.",
       "firstSeen": "2026-11-13T05:18:19Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.randstad.it/offerte-lavoro/cameriere-mfnb_brescia_c65d8dac-f876-4819-aaad-46407bed038a/",
@@ -303,7 +287,7 @@
       "datePosted": "2026-09-16",
       "description": "Randstad Italia, filiale di Brescia, ricerca un/una cameriere/a part-time per catena di ristorazione in zona Sorbanella/Brescia Sud, nessuna esperienza richiesta.",
       "firstSeen": "2026-11-14T05:13:41Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "indeed-alamare-cameriere-bagnolomella",
@@ -351,7 +335,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca staff di accoglienza e portierato per azienda del settore automotive a Brescia.",
       "firstSeen": "2026-11-21T05:14:23Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "indeed-areadocks-sala-brescia",
@@ -383,7 +367,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a promoter per attivita di vendita a Brescia, contratto di lavoro occasionale, inizio previsto 30/11/2026.",
       "firstSeen": "2026-12-03T05:14:44Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/roncadelle-brescia-addetto-a-ristorazione-roncadelle-bs/1367421/",
@@ -415,7 +399,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca staff di accoglienza e portierato per azienda del settore automotive a Brescia.",
       "firstSeen": "2026-12-04T05:14:22Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-promoter/1399021/",
@@ -431,7 +415,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a promoter per attivita di vendita a Brescia.",
       "firstSeen": "2026-12-08T05:13:20Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-promoter/1408753/",
@@ -447,7 +431,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a promoter per attivita di vendita a Brescia.",
       "firstSeen": "2026-12-08T05:13:20Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-brand-ambassador-brescia/2222223231/",
@@ -463,7 +447,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a brand ambassador a tempo determinato per Brescia e provincia, 5 posizioni disponibili, gradita esperienza come promoter/brand ambassador in tabaccheria.",
       "firstSeen": "2026-12-08T05:13:20Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/travagliato-brescia-brand-ambassador/1380813/",
@@ -495,7 +479,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a consulente fragranze (addetto/a vendita profumeria) per Brescia e provincia.",
       "firstSeen": "2026-12-08T05:13:20Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-consulente-fragranze_brescia/1379329/",
@@ -511,7 +495,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a consulente fragranze (addetto/a vendita profumeria) a Brescia.",
       "firstSeen": "2026-12-08T05:13:20Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-consulente-fragranze_brescia-e-provincia/1326843/",
@@ -527,7 +511,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a consulente fragranze (addetto/a vendita profumeria) per Brescia e provincia.",
       "firstSeen": "2026-12-08T05:13:20Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-brand-ambassador/1334045/",
@@ -559,7 +543,7 @@
       "datePosted": null,
       "description": "Gi Group ricerca un/a brand ambassador per multinazionale del settore tabacco (BAT) a Brescia.",
       "firstSeen": "2026-12-09T05:14:15Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-brand-ambassador/1326501/",
@@ -591,7 +575,7 @@
       "datePosted": null,
       "description": "Contratto a tempo indeterminato per allievo/a responsabile bar a Brescia, settore retail/bar.",
       "firstSeen": "2026-12-11T05:14:11Z",
-      "lastSeen": "2026-12-28T05:10:08Z"
+      "lastSeen": "2026-12-29T05:08:30Z"
     },
     {
       "id": "https://www.gigroup.it/offerte-lavoro-dettaglio/brescia-responsabile-sala_-brescia/1394187/",
@@ -639,7 +623,7 @@
       "datePosted": null,
       "description": "Adecco ricerca un/a receptionist part-time a Ospitaletto (BS), riservato a categorie protette (L.68/99).",
       "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-28T05:10:08Z",
+      "lastSeen": "2026-12-29T05:08:30Z",
       "linkVerifyFailCount": 1
     },
     {
@@ -656,7 +640,7 @@
       "datePosted": null,
       "description": "Randstad ricerca un/a addetto/a reception/sales per centro estetico a Brescia.",
       "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-28T05:10:08Z",
+      "lastSeen": "2026-12-29T05:08:30Z",
       "linkVerifyFailCount": 1
     },
     {
@@ -673,8 +657,120 @@
       "datePosted": null,
       "description": "Randstad ricerca un/a barista per attivita a Brescia.",
       "firstSeen": "2026-12-28T05:10:08Z",
-      "lastSeen": "2026-12-28T05:10:08Z",
+      "lastSeen": "2026-12-29T05:08:30Z",
       "linkVerifyFailCount": 1
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
+      "role": "cameriera",
+      "title": "Cameriere/Cameriera - Brescia",
+      "company": null,
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia ricerca un/una cameriere/a per attività di ristorazione a Brescia.",
+      "firstSeen": "2026-12-29T05:08:30Z",
+      "lastSeen": "2026-12-29T05:08:30Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
+      "role": "cameriera",
+      "title": "Cameriere/a - Brescia",
+      "company": null,
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia ricerca un/una cameriere/a per attività di ristorazione a Brescia.",
+      "firstSeen": "2026-12-29T05:08:30Z",
+      "lastSeen": "2026-12-29T05:08:30Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
+      "role": "cameriera",
+      "title": "Cameriere di Sala Part-Time Weekend - Brescia",
+      "company": null,
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "weekend-sera",
+      "datePosted": null,
+      "description": "Randstad Italia, per nota birreria della zona di Brescia (Mompiano), ricerca un/a cameriere/a di sala part-time nel weekend, nessuna esperienza richiesta.",
+      "firstSeen": "2026-12-29T05:08:30Z",
+      "lastSeen": "2026-12-29T05:08:30Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/commesso-settore-gdo-fmnb-brescia-e-provincia_brescia_328558a2-57f1-4ae0-bb9a-89733c1b11d3/",
+      "role": "commessa",
+      "title": "Commesso Settore GDO - Brescia e Provincia",
+      "company": null,
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.randstad.it/offerte-lavoro/commesso-settore-gdo-fmnb-brescia-e-provincia_brescia_328558a2-57f1-4ae0-bb9a-89733c1b11d3/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia ricerca un/a commesso/a per il settore GDO (grande distribuzione organizzata) a Brescia e provincia.",
+      "firstSeen": "2026-12-29T05:08:30Z",
+      "lastSeen": "2026-12-29T05:08:30Z"
+    },
+    {
+      "id": "https://www.randstad.it/offerte-lavoro/banconista_brescia_4c234e9f-c0fb-492f-937e-a9d1b5788ea9/",
+      "role": "barista",
+      "title": "Banconista - Brescia",
+      "company": null,
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.randstad.it/offerte-lavoro/banconista_brescia_4c234e9f-c0fb-492f-937e-a9d1b5788ea9/",
+      "source": "randstad",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Randstad Italia ricerca un/a banconista per attività di bar/pasticceria a Brescia.",
+      "firstSeen": "2026-12-29T05:08:30Z",
+      "lastSeen": "2026-12-29T05:08:30Z"
+    },
+    {
+      "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
+      "role": "barista",
+      "title": "Barista - Bar Atlantic Esselunga (PT/FT) - Brescia",
+      "company": "Bar Atlantic",
+      "location": "Brescia",
+      "comune": "brescia",
+      "url": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
+      "source": "adecco",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Adecco ricerca un/a barista per il Bar Atlantic all'interno di un punto vendita Esselunga a Brescia, part-time o full-time.",
+      "firstSeen": "2026-12-29T05:08:30Z",
+      "lastSeen": "2026-12-29T05:08:30Z"
+    },
+    {
+      "id": "https://www.adecco.com/it-it/cerca-lavoro/cassierea-scaffalistaa-gdo-concesio-concesio-brescia/dc506d57-2112-44e2-8197-452999d2dec4",
+      "role": "cassiera",
+      "title": "Cassiere/a - Scaffalista/a (GDO) - Concesio",
+      "company": null,
+      "location": "Concesio",
+      "comune": "concesio",
+      "url": "https://www.adecco.com/it-it/cerca-lavoro/cassierea-scaffalistaa-gdo-concesio-concesio-brescia/dc506d57-2112-44e2-8197-452999d2dec4",
+      "source": "adecco",
+      "salary": null,
+      "contractType": "indifferente",
+      "datePosted": null,
+      "description": "Adecco ricerca un/a cassiere/a-scaffalista/a per punto vendita GDO a Concesio.",
+      "firstSeen": "2026-12-29T05:08:30Z",
+      "lastSeen": "2026-12-29T05:08:30Z"
     }
   ]
 }
