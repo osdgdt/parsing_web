@@ -690,23 +690,6 @@
       "lastSeen": "2026-12-30T05:08:21Z"
     },
     {
-      "id": "https://www.randstad.it/offerte-lavoro/banconista_brescia_a77cef0e-72e3-46c0-ad2c-5f0eb07d4170/",
-      "role": "cucina",
-      "title": "Banconista",
-      "company": null,
-      "location": "Brescia",
-      "comune": "brescia",
-      "url": "https://www.randstad.it/offerte-lavoro/banconista_brescia_a77cef0e-72e3-46c0-ad2c-5f0eb07d4170/",
-      "source": "randstad",
-      "salary": null,
-      "contractType": "indifferente",
-      "datePosted": null,
-      "description": "Ricerca banconista per attività commerciale a Brescia.",
-      "firstSeen": "2026-12-30T05:08:21Z",
-      "lastSeen": "2026-12-30T05:08:21Z",
-      "linkVerifyFailCount": 1
-    },
-    {
       "role": "barista",
       "title": "Barista - Bar Atlantic Esselunga (PT/FT) - Brescia",
       "company": "Esselunga",
@@ -720,7 +703,8 @@
       "description": "Ricerca di un/a barista per il Bar Atlantic presso Esselunga di Brescia, disponibilita part-time o full-time.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/barista-bar-atlantic-esselunga-pt-ft-brescia-brescia-brescia/499c0488-1461-4f36-bfaa-47240f87a86e",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "cassiera",
@@ -736,7 +720,8 @@
       "description": "Ricerca di cassiere/a e scaffalista/a per punto vendita GDO a Concesio.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/cassierea-scaffalistaa-gdo-concesio-concesio-brescia/dc506d57-2112-44e2-8197-452999d2dec4",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "cucina",
@@ -752,7 +737,8 @@
       "description": "Ricerca di banconista per attivita a Brescia.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/banconista-fm-brescia-brescia/62cdb813-ee08-4be3-89e4-0eaa0bb1b4f3",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "commessa",
@@ -768,7 +754,8 @@
       "description": "Addetto/a vendite part-time a Rodengo-Saiano.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/operaioa-addettoa-vendite-parttime-rodengo-saiano-brescia/3491b63c-897d-4844-a5e5-0796273be4a4",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "commessa",
@@ -784,7 +771,8 @@
       "description": "Ricerca addetti/e vendita per supermercato a Brescia.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addettie-vendita-supermercato-brescia-brescia-brescia/1871-454",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "commessa",
@@ -800,7 +788,8 @@
       "description": "Addetto/a vendita reparto pane, part-time, a Brescia.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addetti-vendita-reparto-pane-part-time-brescia-brescia-brescia/a96395fe-eaaa-4162-972a-ccce159e01a4",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "reception",
@@ -816,7 +805,8 @@
       "description": "Addetto/a accoglienza per sala slot a San Zeno Naviglio.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addettoa-accoglienza-sala-slot-san-zeno-san-zeno-naviglio-brescia/fd88baf1-56f1-456d-a9ad-41c99670e54b",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "commessa",
@@ -832,7 +822,8 @@
       "description": "Addetto/a vendite riservato a categorie protette (L.68/99) per Mondo Convenienza a Brescia.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addettoa-vendite-cat-prot-per-mondo-convenienzabrescia-brescia-brescia/1635-8817",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "commessa",
@@ -848,7 +839,8 @@
       "description": "Addetto/a vendite a Roncadelle.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addetto-vendite-roncadelle-brescia/023f00ea-02b4-4067-baa5-8fdd514a6995",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "commessa",
@@ -864,7 +856,8 @@
       "description": "Ricerca addetti supermercato a Castenedolo.",
       "id": "https://www.adecco.com/it-it/cerca-lavoro/addetti-supermercato-castenedolo-brescia/058a9db5-ae61-4edb-a400-b5b9afe3110b",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "commessa",
@@ -880,7 +873,8 @@
       "description": "Commesso/a per il settore GDO, Brescia e provincia, contratto in somministrazione CCNL commercio.",
       "id": "https://www.randstad.it/offerte-lavoro/commesso-settore-gdo-fmnb-brescia-e-provincia_brescia_328558a2-57f1-4ae0-bb9a-89733c1b11d3/",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "cameriera",
@@ -896,7 +890,8 @@
       "description": "Ricerca cameriere/a per attivita di ristorazione a Brescia.",
       "id": "https://www.randstad.it/offerte-lavoro/camerierecameriera_brescia_d87a0c9e-07c7-45fd-b403-35412f3b7a7e/",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "cameriera",
@@ -912,7 +907,8 @@
       "description": "Cameriere/a di sala, part-time nel weekend, a Brescia.",
       "id": "https://www.randstad.it/offerte-lavoro/cameriere-di-sala-part-time-weekend-mfnb_brescia_e7a71b3c-91ca-41a5-a8e6-b9e4067ce3c1/",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     },
     {
       "role": "cameriera",
@@ -928,7 +924,8 @@
       "description": "Ricerca cameriere/a a Brescia.",
       "id": "https://www.randstad.it/offerte-lavoro/camerierea_brescia_0b4a3b78-ed55-4b64-8972-f09e21db5c0b/",
       "firstSeen": "2026-12-31T05:06:18Z",
-      "lastSeen": "2026-12-31T05:06:18Z"
+      "lastSeen": "2026-12-31T05:06:18Z",
+      "linkVerifyFailCount": 1
     }
   ]
 }
